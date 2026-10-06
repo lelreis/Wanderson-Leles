@@ -4,7 +4,7 @@
 
 ---
 
-Analista de Business Intelligence com mais de 4 anos de experiência, formado em Análise Clínicas e atualmente cursando Banco de Dados. Apaixonado por transformar dados em decisões estratégicas, atuo com extração, modelagem e visualização de dados, além do desenvolvimento de APIs robustas. Minhas principais stacks incluem Javascript, Node.js, TypeScript, React, MySQL e Python.
+Desenvolvedor Full Stack e Analista de Business Intelligence com mais de 4 anos de experiência, formado em Análises Clínicas e atualmente cursando Banco de Dados. Apaixonado por transformar dados em decisões estratégicas, atuo com extração, modelagem e visualização de dados, além do desenvolvimento de aplicações completas, do back-end ao front-end. Tenho experiência sólida na criação de APIs robustas e em integrações entre sistemas e serviços de terceiros, automatizando processos e conectando plataformas. Minhas principais stacks incluem JavaScript, Node.js, TypeScript, React, MySQL e Python.
 
 ---
 
